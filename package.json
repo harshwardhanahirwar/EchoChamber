@@ -1,0 +1,21 @@
+{
+  "name": "echo-chamber",
+  "version": "1.0.0",
+  "description": "Real-time social audio platform",
+  "private": true,
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.2",
+    "agora-rtc-sdk-ng": "^4.24.2",
+    "axios": "^1.13.6",
+    "framer-motion": "^12.36.0",
+    "lucide-react": "^0.577.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.13.1",
+    "socket.io-client": "^4.8.3"
+  }
+}
