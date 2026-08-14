@@ -54,7 +54,7 @@ root
 ### 1️⃣ Clone Repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/EchoChamber.git
+git clone https://github.com/harshwardhanahirwar/EchoChamber.git
 cd EchoChamber
 ```
 
